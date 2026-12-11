@@ -493,3 +493,14 @@ form.contact-form { background: var(--white); border-radius: var(--radius); padd
 @media (max-width: 560px) { .article-gallery { grid-template-columns: 1fr; } }
 .post-card .post-thumb { overflow: hidden; }
 .post-card .post-thumb img { aspect-ratio: 16 / 9; height: auto; }
+
+/* ---------- Portfolio: poster / social graphic grids ---------- */
+.gallery-head { margin-top: 36px; font-size: 1.25rem; }
+.poster-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 18px 0 8px; }
+.poster-grid--3 { grid-template-columns: repeat(3, 1fr); }
+.poster-grid figure { margin: 0; }
+.poster-grid img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; box-shadow: 0 6px 18px rgba(60,74,76,.12); transition: transform .25s ease, box-shadow .25s ease; }
+.poster-grid a:hover img { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(60,74,76,.2); }
+.poster-grid figcaption { font-size: .82rem; color: var(--muted); margin-top: 8px; text-align: center; }
+@media (max-width: 860px) { .poster-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .poster-grid, .poster-grid--3 { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
