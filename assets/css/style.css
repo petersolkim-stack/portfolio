@@ -478,3 +478,8 @@ form.contact-form { background: var(--white); border-radius: var(--radius); padd
 .case-cover--slide { aspect-ratio: 16 / 9; object-fit: cover; }
 .case-gallery--slides img { aspect-ratio: 16 / 9; transition: transform .25s ease, box-shadow .25s ease; }
 .case-gallery--slides a:hover img { transform: translateY(-2px); box-shadow: var(--shadow); }
+
+/* ---------- Writing sample figure ---------- */
+.writing-figure { margin: 28px 0; }
+.writing-figure img { display: block; width: 100%; max-width: 560px; border-radius: 12px; box-shadow: var(--shadow); }
+.writing-figure figcaption { font-family: var(--sans); font-size: .85rem; color: var(--teal-deep); margin-top: 10px; }
