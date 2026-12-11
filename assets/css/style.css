@@ -465,3 +465,11 @@ form.contact-form { background: var(--white); border-radius: var(--radius); padd
 .video-link:hover img { transform: scale(1.02); }
 .video-link:hover .play, .video-link:focus-visible .play { transform: scale(1.08); background: var(--white); }
 @media (max-width: 600px) { .video-link .play { width: 64px; height: 64px; } .video-link .play svg { width: 26px; height: 26px; } }
+
+/* ---------- Experience: compact leadership role cards ---------- */
+.roles { margin-top: 32px; }
+.role h3 { margin-bottom: .15em; }
+.role .role-org { font-family: var(--serif); font-size: 1.05rem; color: var(--teal-deep); margin-bottom: .9em; }
+.role ul { margin: 0; padding-left: 1.1em; }
+.role li { margin: .35em 0; }
+.role p { margin: 0; }
