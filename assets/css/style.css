@@ -473,3 +473,8 @@ form.contact-form { background: var(--white); border-radius: var(--radius); padd
 .role ul { margin: 0; padding-left: 1.1em; }
 .role li { margin: .35em 0; }
 .role p { margin: 0; }
+
+/* ---------- Portfolio: slide-deck case studies ---------- */
+.case-cover--slide { aspect-ratio: 16 / 9; object-fit: cover; }
+.case-gallery--slides img { aspect-ratio: 16 / 9; transition: transform .25s ease, box-shadow .25s ease; }
+.case-gallery--slides a:hover img { transform: translateY(-2px); box-shadow: var(--shadow); }
