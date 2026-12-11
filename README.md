@@ -11,7 +11,7 @@ A static site (plain HTML, CSS and JS) with nothing to build. It's ready for Git
 | `resume.html` | Embedded + downloadable resume |
 | `education.html` | UMD Smith School, courses, writing sample, Strategic Design Fellows |
 | `portfolio.html` | Case studies (problem → challenges → process → outcome, creative brief) |
-| `blog.html`, `post-*.html` | Two blog posts |
+| `blog.html`, `post-*.html` | Blog and posts (podcast episode) |
 | `contact.html` | Contact info + working contact form |
 
 ## Editing
