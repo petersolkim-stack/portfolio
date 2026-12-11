@@ -448,3 +448,20 @@ form.contact-form { background: var(--white); border-radius: var(--radius); padd
 .stat-row--4 { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 900px) { .stat-row--4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .stat-row--4 { grid-template-columns: 1fr; } }
+
+/* ---------- Blog: image thumbnails & clickable video ---------- */
+.post-card .post-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.video-link {
+  position: relative; display: block; border-radius: var(--radius); overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.video-link img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .3s ease; }
+.video-link .play {
+  position: absolute; inset: 0; margin: auto; width: 88px; height: 88px; border-radius: 50%;
+  background: rgba(255,255,255,.92); color: var(--teal-deep); display: grid; place-items: center;
+  box-shadow: var(--shadow); transition: transform .2s ease, background .2s ease;
+}
+.video-link .play svg { width: 34px; height: 34px; margin-left: 5px; }
+.video-link:hover img { transform: scale(1.02); }
+.video-link:hover .play, .video-link:focus-visible .play { transform: scale(1.08); background: var(--white); }
+@media (max-width: 600px) { .video-link .play { width: 64px; height: 64px; } .video-link .play svg { width: 26px; height: 26px; } }
