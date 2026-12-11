@@ -483,3 +483,13 @@ form.contact-form { background: var(--white); border-radius: var(--radius); padd
 .writing-figure { margin: 28px 0; }
 .writing-figure img { display: block; width: 100%; max-width: 560px; border-radius: 12px; box-shadow: var(--shadow); }
 .writing-figure figcaption { font-family: var(--sans); font-size: .85rem; color: var(--teal-deep); margin-top: 10px; }
+
+/* ---------- Blog: image galleries in articles ---------- */
+.article-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin: 28px 0 36px; }
+.article-gallery figure { margin: 0; }
+.article-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; transition: transform .25s ease, box-shadow .25s ease; }
+.article-gallery a:hover img { transform: translateY(-2px); box-shadow: var(--shadow); }
+.article figure > a > img { width: 100%; display: block; border-radius: 12px; }
+@media (max-width: 560px) { .article-gallery { grid-template-columns: 1fr; } }
+.post-card .post-thumb { overflow: hidden; }
+.post-card .post-thumb img { aspect-ratio: 16 / 9; height: auto; }
