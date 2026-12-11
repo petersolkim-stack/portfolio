@@ -508,3 +508,6 @@ form.contact-form { background: var(--white); border-radius: var(--radius); padd
 .more-posters summary { cursor: pointer; font-family: var(--sans); color: var(--teal-deep); font-size: .95rem; letter-spacing: .04em; padding: 10px 0; }
 .more-posters summary:hover { color: var(--teal-ink); }
 .infographic-grid img { object-position: top; }
+.article-gallery--3 { grid-template-columns: repeat(3, 1fr); }
+.poster-grid--2 { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
+@media (max-width: 700px) { .article-gallery--3 { grid-template-columns: 1fr; } }
