@@ -507,3 +507,4 @@ form.contact-form { background: var(--white); border-radius: var(--radius); padd
 .more-posters { margin-top: 18px; }
 .more-posters summary { cursor: pointer; font-family: var(--sans); color: var(--teal-deep); font-size: .95rem; letter-spacing: .04em; padding: 10px 0; }
 .more-posters summary:hover { color: var(--teal-ink); }
+.infographic-grid img { object-position: top; }
